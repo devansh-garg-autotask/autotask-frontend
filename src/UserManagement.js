@@ -154,10 +154,10 @@ function UserManagement() {
         <input name="password" placeholder="Password" type="password" onChange={handleChange} required />
         <select name="department" value={formData.department} onChange={handleChange} required>
             <option value="" disabled>Select Department</option>
-            <option value="Admin">IT</option>
-            <option value="Manager">HR</option>
-            <option value="Submitter">Finance</option>
-            <option value="Viewer">Marketing</option>
+            <option value="IT">IT</option>
+            <option value="HR">HR</option>
+            <option value="Finance">Finance</option>
+            <option value="Marketing">Marketing</option>
         </select>
 
         <select name="role" value={formData.role} onChange={handleChange} required>
