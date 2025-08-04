@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/autotask-frontend/static/css/main.dcbca063.css",
+    "main.js": "/autotask-frontend/static/js/main.46cddf12.js",
+    "static/js/453.26fbfee6.chunk.js": "/autotask-frontend/static/js/453.26fbfee6.chunk.js",
+    "index.html": "/autotask-frontend/index.html",
+    "main.dcbca063.css.map": "/autotask-frontend/static/css/main.dcbca063.css.map",
+    "main.46cddf12.js.map": "/autotask-frontend/static/js/main.46cddf12.js.map",
+    "453.26fbfee6.chunk.js.map": "/autotask-frontend/static/js/453.26fbfee6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dcbca063.css",
+    "static/js/main.46cddf12.js"
+  ]
+}
